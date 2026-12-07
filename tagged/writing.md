@@ -23,8 +23,8 @@ _<sup>https://github.com/TalAter/awesome-book-authoring#readme</sup>_
 * **tags**: [awesome-list](../tagged/awesome-list.md), [book](../tagged/book.md), [authoring](../tagged/authoring.md), [writing](../tagged/writing.md)
 * :octocat: **[source code](https://github.com/TalAter/awesome-book-authoring#readme)**
 ---
-#### [Drivel Defence text](http://www.plainenglish.co.uk/drivel-defence-text.html)
-_<sup>http://www.plainenglish.co.uk/drivel-defence-text.html</sup>_
+#### [Sentence Counter – Count Sentences Online](https://textbases.app/text-tools/sentence-counter/)
+_<sup>https://textbases.app/text-tools/sentence-counter/</sup>_
 
 This tools numbers to words in your sentences in a nice report.
 
